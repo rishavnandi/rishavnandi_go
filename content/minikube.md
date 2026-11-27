@@ -1,15 +1,15 @@
 ---
 title: "Setup Minikube on WSL2"
 date: "2023-01-03"
-description: "Install Minikube and kubectl on WSL2 with Docker Desktop."
+description: "Install Minikube on WSL2 with Docker Desktop and download kubectl."
 category: 'Tutorial'
 writing: false
 published: true
 tags: ["docker", "kubernetes", "minikube", "wsl2"]
 ---
 
-Minikube runs a Kubernetes cluster locally. This guide installs Minikube and
-kubectl on WSL2 with Docker Desktop as the driver.
+Minikube runs a Kubernetes cluster locally. This guide installs it on WSL2 with
+Docker Desktop as the driver, then downloads `kubectl`.
 
 ## Prerequisites
 
@@ -69,9 +69,9 @@ Set Docker as the driver:
 minikube config set driver docker
 ```
 
-## Install kubectl
+## Download kubectl
 
-Install `kubectl`:
+Download `kubectl` to the current directory:
 
 ```bash
 curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"

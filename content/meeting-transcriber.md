@@ -1,5 +1,5 @@
 ---
-title: "A Meeting Transcriber with Local Audio and Hosted Summaries"
+title: "Local Meeting Transcription with Hosted Summaries"
 date: "2026-10-31"
 description: "Transcribes audio locally and sends transcript text to a hosted model for summaries."
 category: 'Writeup'

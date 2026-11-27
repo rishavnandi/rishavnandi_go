@@ -42,7 +42,7 @@
       </footer>
     </div>
     {{if .SearchLabel}}
-    {{/* Only the search pages need htmx. Everything else ships zero JS. */}}
+    {{/* htmx powers live search on these pages. Every page includes the inline theme script. */}}
     <script src="/htmx.min.js" defer></script>
     {{end}}
     {{template "vercel" .}}

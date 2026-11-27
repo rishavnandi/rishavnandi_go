@@ -15,8 +15,8 @@ Every route except `/projects` and `/posts` is rendered once at startup into a
 request so htmx can filter results. Their content still renders without
 JavaScript, but live search requires htmx.
 
-htmx loads only on those two pages. Every page also includes a small inline
-script for the theme toggle. Chroma highlights code at build time.
+htmx loads only on those two pages. Every page also includes an inline theme
+script. Chroma highlights code at build time.
 
 `/projects` fetches repos from the GitHub API on demand, cached five minutes, with
 `s-maxage=300` so a CDN absorbs the calls. New public repos appear on their own.
