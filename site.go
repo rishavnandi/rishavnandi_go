@@ -6,7 +6,7 @@ const (
 	siteURL   = "https://www.rishavnandi.com"
 	siteName  = "Rishav Nandi"
 	siteTitle = siteName + " | Gen AI Platform Engineer & DevOps"
-	desc      = siteName + " is a Gen AI Platform Engineer and DevOps practitioner building AI infrastructure, automation, and self-hosted systems."
+	desc      = siteName + " is a Gen AI Platform Engineer and DevOps practitioner. He builds LLM data pipelines, automates infrastructure, and maintains self-hosted tools."
 	socialImg = siteURL + "/images/readme_img.png"
 )
 

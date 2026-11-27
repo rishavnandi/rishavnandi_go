@@ -8,7 +8,7 @@ published: true
 tags: ["ansible", "tailscale", "opencode", "selfhosted"]
 ---
 
-Command Code's Go plan costs a dollar, and its limits count against one account over a rolling window. Two accounts means two windows. The obvious move — put both keys on one box — defeats itself. Every request would leave from the same address, and source IP is the first thing anyone looks at when two cheap accounts behave like one user.
+Command Code's Go plan costs a dollar, and its limits count against one account over a rolling window. Two accounts means two windows. Putting both keys on one box seems obvious, but every request would leave from the same address. A provider can check source IPs when two accounts behave like one user.
 
 So each account needs its own egress. That one constraint decides the whole layout.
 
@@ -49,7 +49,7 @@ COMMANDCODE_API_KEY={{ vault_data.cc_keys[inventory_hostname] }}
 COMMANDCODE_CLI_VERSION={{ cc_cli_version }}
 ```
 
-The playbook also settles a trap. The bridge bakes in CLI version `1.74.0`, and the published CLI is `1.84.0`. Ten releases of drift eventually produces a hard 403 that names a version and looks nothing like a rate limit. So each run reads `npm view command-code version` on the controller — the VPSes have no npm, only the container does — and writes the result into every env file. The pin refreshes when you run the playbook, not on a timer. No cron, no workflows, no scripts on the hosts, no registry.
+The playbook also handles a version mismatch. The bridge uses CLI version `1.74.0`, while the published CLI is `1.84.0`. That mismatch eventually produces a 403 naming the version, which looks nothing like a rate limit. Each run reads `npm view command-code version` on the controller. The VPSes have no npm, so the controller makes the request and writes the result into every env file. The pin updates when you run the playbook, not on a timer. There is no cron, workflow, script on the hosts, or registry.
 
 The first run is the experiment. On one vCPU with an 8G swapfile, the upstream project's full verify suite may be slow or thrash. Run `--limit heimdall` first; the version pin sits inside the fleet play, so a limit does not skip it.
 
@@ -65,7 +65,7 @@ A single container holding both keys would park the spent account properly. It w
 
 ## The risk
 
-This is a workaround for per-account limits. The bridge does not bypass those limits — each account still runs on its own quota — but pooling two accounts for more total throughput is a question for Command Code, not a configuration trick.
+This is a workaround for per-account limits. Each account still runs on its own quota. Whether pooling two accounts for more throughput is allowed depends on Command Code's terms.
 
 Running this may violate the provider's terms. Accounts can be suspended or banned, and that can happen without warning and without an error that explains itself. The layout keeps egress IPs and project slugs distinct. That does not hide anything from an operator who decides to look.
 

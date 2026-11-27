@@ -1,14 +1,14 @@
 ---
-title: "A Meeting Transcriber That Never Phones Home"
+title: "A Meeting Transcriber with Local Audio and Hosted Summaries"
 date: "2026-10-31"
-description: "Recording in, transcript and summary out, with every byte processed on your own machine."
+description: "Transcribes audio locally and sends transcript text to a hosted model for summaries."
 category: 'Writeup'
 writing: false
 published: true
 tags: ["go", "htmx", "speech", "privacy", "homelab"]
 ---
 
-Drop a recording on a web page and get a transcript with speaker labels, plus a summary. The page is a Go server, the work happens on one box, and the audio never leaves it.
+Drop a recording on a web page and get a transcript with speaker labels, plus a summary. A Go server runs the audio recognition locally. The audio stays on that machine, while transcript text goes to a hosted model for the summary.
 
 ## The upload
 
