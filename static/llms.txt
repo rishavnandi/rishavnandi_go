@@ -14,6 +14,11 @@ Use the homepage for profile and experience, the projects page for public work, 
 
 - [Automate your homelab setup with Ansible](https://www.rishavnandi.com/post/homelab): Tutorial for automating a Docker homelab with Ansible
 - [Install Minikube on WSL2](https://www.rishavnandi.com/post/minikube): Tutorial for installing and configuring Minikube on WSL2
+- [A Three-Node K3s Cluster on OCI's Free Tier](https://www.rishavnandi.com/post/oci-k3s): Three Always Free OCI instances provisioned with Terraform and configured with Ansible, with a mix of ARM and AMD64 nodes
+- [Pooling Cheap Command Code Accounts Behind One Router](https://www.rishavnandi.com/post/command-code-gateway): Three VPSes, two low-cost accounts, and one bridge per host, with OpenCode connecting to a single endpoint
+- [Local Meeting Transcription with Hosted Summaries](https://www.rishavnandi.com/post/meeting-transcriber): Transcribes audio on your own machine and sends transcript text to a hosted model for summaries
+- [TSDeck: Pick self-hosted apps, run one command](https://www.rishavnandi.com/post/tsdeck): Pick self-hosted apps, run one curl command, and get Docker containers served over Tailscale HTTPS
+- [Unlocking an Airtel ZTE F670L ONT](https://www.rishavnandi.com/post/zte-f670l-unlock): Tutorial for opening telnet, clearing the region lock, restoring PPPoE and SIP, and reaching bridge mode
 
 ## Optional
 
