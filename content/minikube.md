@@ -1,15 +1,15 @@
 ---
-title: "Setup Minikube on WSL2"
+title: "Install Minikube on WSL2"
 date: "2023-01-03"
-description: "Install Minikube on WSL2 with Docker Desktop and download kubectl."
+description: "Install Minikube on WSL2 with Docker Desktop as the driver, then download kubectl."
 category: 'Tutorial'
 writing: false
 published: true
 tags: ["docker", "kubernetes", "minikube", "wsl2"]
 ---
 
-Minikube runs a Kubernetes cluster locally. This guide installs it on WSL2 with
-Docker Desktop as the driver, then downloads `kubectl`.
+Minikube runs a Kubernetes cluster on your machine. This guide installs it on WSL2
+with Docker Desktop as the driver, then downloads `kubectl`.
 
 ## Prerequisites
 
@@ -21,7 +21,7 @@ You need:
 
 ## Enable systemd
 
-Minikube uses systemd to manage the cluster. Enable systemd in WSL2 by adding
+Minikube requires systemd to manage the cluster. Enable systemd in WSL2 by adding
 this configuration to `/etc/wsl.conf`.
 
 Create `/etc/wsl.conf`:

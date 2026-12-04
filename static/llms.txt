@@ -1,8 +1,8 @@
 # Rishav Nandi
 
-> Personal website of Rishav Nandi, an AI Platform Engineer and DevOps practitioner from India focused on AI infrastructure, automation, open-source software, and self-hosted systems.
+> Personal website of Rishav Nandi, a Gen AI Platform Engineer and DevOps practitioner in India. The site covers AI infrastructure, automation, open-source software, and self-hosted systems.
 
-Use the homepage for Rishav's profile and experience, the projects page for his public work, and the posts below for technical tutorials.
+Use the homepage for profile and experience, the projects page for public work, and the posts below for technical tutorials.
 
 ## Main pages
 
@@ -13,7 +13,7 @@ Use the homepage for Rishav's profile and experience, the projects page for his 
 ## Posts
 
 - [Automate your homelab setup with Ansible](https://www.rishavnandi.com/post/homelab): Tutorial for automating a Docker homelab with Ansible
-- [Setup Minikube on WSL2](https://www.rishavnandi.com/post/minikube): Tutorial for installing and configuring Minikube on WSL2
+- [Install Minikube on WSL2](https://www.rishavnandi.com/post/minikube): Tutorial for installing and configuring Minikube on WSL2
 
 ## Optional
 

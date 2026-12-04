@@ -73,7 +73,7 @@ wg_password: <wg_password>
 codeserver_password: <codeserver_password>
 ```
 
-Use your server's username and IP. Set `puid` and `pgid` to the values from `id`, set `timezone` to your timezone, and enter the WireGuard and Code Server passwords.
+Set `username` and `ip_address` to your server's values. Set `puid` and `pgid` to the values from `id`. Set `timezone` to your timezone. Enter the WireGuard and Code Server passwords.
 
 Get your PUID and PGID by running:
 

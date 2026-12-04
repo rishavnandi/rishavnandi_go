@@ -112,7 +112,7 @@ func TestSearch(t *testing.T) {
 		return w.Body.String()
 	}
 
-	if got := frag("/posts?q=minikube"); !strings.Contains(got, "Setup Minikube on WSL2") ||
+	if got := frag("/posts?q=minikube"); !strings.Contains(got, "Install Minikube on WSL2") ||
 		strings.Contains(got, "homelab setup with Ansible") {
 		t.Error("posts search should match only the minikube post")
 	}
